@@ -63,6 +63,6 @@ The database contains six tables:
 ## Conclusion
 This project demonstrates my practical understanding of SQL and its application in business data analysis. It represents my learning journey in Data Analytics and my ability to use SQL to answer business-related questions.
 
-**Project:** ABC Technologies – Sales & Customer Analysis  
+**Project:**  SQL-Data-Analytics-Project  
 **Database:** MySQL  
 **Category:** Data Analytics Portfolio Project
